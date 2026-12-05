@@ -91,3 +91,5 @@ AIORNOR/
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
+
+Project write-up: https://www.samcodeman.com/work/aiornor
